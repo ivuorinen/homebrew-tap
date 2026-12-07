@@ -12,4 +12,4 @@ node = "26.14.0"
 # opens its PR with it.
 gh = "2.106.0"
 # Runs the .pre-commit-config.yaml hooks.
-prek = "0.5.12"
+prek = "0.6.0"
