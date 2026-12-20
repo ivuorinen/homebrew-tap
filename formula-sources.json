@@ -7,6 +7,7 @@
     "repo": "ivuorinen/gh-action-readme",
     "desc": "Generate documentation for GitHub Actions with themes and multiple formats"
   },
+  { "repo": "ivuorinen/f2b" },
   { "repo": "ivuorinen/gh-history" },
   { "repo": "ivuorinen/gh-calver" },
   { "repo": "ivuorinen/pinboard-checker" },
