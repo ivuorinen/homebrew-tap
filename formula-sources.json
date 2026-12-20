@@ -9,6 +9,7 @@
   },
   { "repo": "ivuorinen/gh-history" },
   { "repo": "ivuorinen/gh-calver" },
+  { "repo": "ivuorinen/nitpicker-tui" },
   { "repo": "ivuorinen/pinboard-checker" },
   {
     "repo": "ivuorinen/git-dirty",
