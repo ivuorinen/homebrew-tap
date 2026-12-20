@@ -13,5 +13,6 @@
   {
     "repo": "ivuorinen/git-dirty",
     "desc": "Tree view of git repositories with branch, dirty state and ahead/behind status"
-  }
+  },
+  { "repo": "ivuorinen/sieve-to-mermaid" }
 ]
